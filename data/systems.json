@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-31",
+  "source": "https://alupro-krd.ru/api/catalog.json",
+  "currency": "RUB",
+  "region": "Краснодарский край и Республика Адыгея",
+  "publisher": {
+    "legal_name": "ООО «АЛЮПРО»",
+    "brand": "АЛЮПРО",
+    "inn": "2311356540",
+    "ogrn": "1232300064358",
+    "website": "https://alupro-krd.ru/",
+    "city": "Краснодар",
+    "attestations": [
+      "АТ 984/25 (ALT C43/C48, ALT W62/W72)",
+      "АТ 985/25 (ALT SL160, ALT SL130)"
+    ],
+    "test_protocols": [
+      "Протокол № 485 (ALT W62)",
+      "Протокол № 486 (ALT SL160)"
+    ]
+  },
+  "systems": [
+    {
+      "series": "ALT W62",
+      "category": "Тёплые окна и двери",
+      "frame_depth_mm": 62,
+      "thermal_break_mm": 24,
+      "max_glass_mm": 40,
+      "price_from_rub": 25000,
+      "unit": "₽/м²",
+      "production_days": "14–21 рабочих дней",
+      "best_for": "Частные дома, арочные проёмы, коммерческие входные группы",
+      "url": "https://alupro-krd.ru/%D1%82%D0%B5%D0%BF%D0%BB%D1%8B%D0%B5-%D0%BE%D0%BA%D0%BD%D0%B0-%D0%B8-%D0%B4%D0%B2%D0%B5%D1%80%D0%B8/alt-w62/"
+    },
+    {
+      "series": "ALT W72",
+      "category": "Энергоэффективные окна и панорамные двери",
+      "frame_depth_mm": 72,
+      "thermal_break_mm": 34,
+      "max_glass_mm": 54,
+      "price_from_rub": 30000,
+      "unit": "₽/м²",
+      "production_days": "14–21 рабочих дней",
+      "best_for": "Панорамное остекление коттеджей, повышенная шумо- и теплоизоляция, скрытая створка W72 HS",
+      "url": "https://alupro-krd.ru/%D1%82%D0%B5%D0%BF%D0%BB%D1%8B%D0%B5-%D0%BE%D0%BA%D0%BD%D0%B0-%D0%B8-%D0%B4%D0%B2%D0%B5%D1%80%D0%B8/alt-w72/"
+    },
+    {
+      "series": "Входные двери ALT W62 / W72",
+      "category": "Тёплые входные двери",
+      "frame_depth_mm": 62,
+      "thermal_break_mm": 24,
+      "max_glass_mm": 40,
+      "price_from_rub": 80000,
+      "unit": "₽ за дверь",
+      "price_sqm_rub": 36000,
+      "production_days": "14–21 рабочих дней",
+      "best_for": "Уличные входные двери в частный дом и коммерческие входные группы",
+      "url": "https://alupro-krd.ru/%D1%82%D0%B5%D0%BF%D0%BB%D1%8B%D0%B5-%D0%BE%D0%BA%D0%BD%D0%B0-%D0%B8-%D0%B4%D0%B2%D0%B5%D1%80%D0%B8/vhodnye-dveri/"
+    },
+    {
+      "series": "ALT SL160",
+      "category": "Подъёмно-раздвижные HS-порталы",
+      "frame_depth_mm": 160,
+      "thermal_break_mm": 34,
+      "max_glass_mm": 50,
+      "price_from_rub": 45000,
+      "unit": "₽/м²",
+      "production_days": "14–21 рабочих дней",
+      "best_for": "Выходы на террасу и к бассейну, створки до 400 кг, низкий безбарьерный порог",
+      "url": "https://alupro-krd.ru/%D0%BF%D0%BE%D1%80%D1%82%D0%B0%D0%BB%D1%8B/alt-sl160/"
+    },
+    {
+      "series": "ALT BF73",
+      "category": "Складные панорамные двери-гармошка",
+      "frame_depth_mm": 73,
+      "thermal_break_mm": 28,
+      "max_glass_mm": 44,
+      "price_from_rub": 48000,
+      "unit": "₽/м²",
+      "production_days": "14–21 рабочих дней",
+      "best_for": "Полностью раскрываемые проёмы террас, веранд и ресторанов",
+      "url": "https://alupro-krd.ru/%D0%BF%D0%BE%D1%80%D1%82%D0%B0%D0%BB%D1%8B/skladnye-dveri-garmoshka/"
+    },
+    {
+      "series": "ALT F50",
+      "category": "Стоечно-ригельные фасады и зимние сады",
+      "frame_depth_mm": 50,
+      "thermal_break_mm": 34,
+      "max_glass_mm": 54,
+      "price_from_rub": 27000,
+      "unit": "₽/м²",
+      "production_days": "30–45 рабочих дней",
+      "best_for": "Витражи второго света 4–6 м, структурные углы F50 SG, зимние сады и стеклянные крыши",
+      "url": "https://alupro-krd.ru/%D1%84%D0%B0%D1%81%D0%B0%D0%B4%D1%8B/alt-f50/"
+    },
+    {
+      "series": "ALT C48 / ALT 100 / ALT 110",
+      "category": "Холодное остекление и перегородки",
+      "frame_depth_mm": 48,
+      "thermal_break_mm": 0,
+      "max_glass_mm": 26,
+      "price_from_rub": 15000,
+      "unit": "₽/м²",
+      "production_days": "10–15 рабочих дней",
+      "best_for": "Офисные перегородки до 40 дБ, холодные террасы, балконы, тамбуры",
+      "url": "https://alupro-krd.ru/%D1%85%D0%BE%D0%BB%D0%BE%D0%B4%D0%BD%D1%8B%D0%B5-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B/"
+    },
+    {
+      "series": "ALT SP50",
+      "category": "Внешняя солнцезащита",
+      "frame_depth_mm": 50,
+      "thermal_break_mm": 0,
+      "max_glass_mm": 0,
+      "price_from_rub": 11000,
+      "unit": "₽/м²",
+      "production_days": "14–21 рабочих дней",
+      "best_for": "Фасадные солнцезащитные ламели для южных витражей и коттеджей",
+      "url": "https://alupro-krd.ru/%D0%B2%D0%BD%D0%B5%D1%88%D0%BD%D1%8F%D1%8F-%D1%81%D0%BE%D0%BB%D0%BD%D1%86%D0%B5%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0/"
+    }
+  ]
+}
